@@ -1,0 +1,1 @@
+![PDBe-KB logo](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/img/PDBe-KB-logo-white.png)
