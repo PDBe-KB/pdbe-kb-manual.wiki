@@ -10,4 +10,4 @@ For example: [https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/O15409](https://www.eb
 
 The following image summarizes the process:
 
-![Sequence conservation pipeline](https://drive.google.com/uc?id=1tS3ENWkz21MRnaor2EBXpG_n8YKUcJLB)
+![Sequence conservation pipeline](https://drive.google.com/uc?id=1THo8fqtcvnnUc7u49_GMo2YGKObfyGOv)
