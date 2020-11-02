@@ -4,10 +4,10 @@ Sequence conservation scores and amino acid probabilities are displayed on PDBe-
 
 For example: [https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/O15409](https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/O15409)
 
-![Sequence conservation example at PDBe-KB](https://drive.google.com/uc?id=1fLFSCG71ILpgveMV5qBj2sHoSd5OBtR2)
+![Sequence conservation example at PDBe-KB](https://wwwdev.ebi.ac.uk/pdbe/pdbe-kb/static/docs/seqcon/sequence_conservation_track_in_ProtVista.jpg)
 
 ## Data generation
 
 The following image summarizes the process:
 
-![Sequence conservation pipeline](https://drive.google.com/uc?id=1THo8fqtcvnnUc7u49_GMo2YGKObfyGOv)
+![Sequence conservation pipeline](https://wwwdev.ebi.ac.uk/pdbe/pdbe-kb/static/docs/seqcon/sequence_conservation_pipeline.png)
