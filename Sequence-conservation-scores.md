@@ -1,3 +1,5 @@
+[[Home]] > **Sequence conservation scores**
+
 # Sequence conservation scores
 
 Sequence conservation scores and amino acid probabilities are displayed on PDBe-KB aggregated views of proteins.
