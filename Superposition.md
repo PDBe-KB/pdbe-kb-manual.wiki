@@ -1,3 +1,5 @@
+[[Home]] > **Superposition**
+
 # Superposition documentation
 
 A weekly process generates superposed UniProt segments for the whole PDB archive. These superpositions are made available on the [aggregated views of proteins](https://pdbe-kb.org/proteins), where clustered, superposed PDB chains can be displayed using the interactive 3D molecular viewer, [Mol*](https://github.com/PDBeurope/pdbe-molstar/wiki).
