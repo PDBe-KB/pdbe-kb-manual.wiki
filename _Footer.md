@@ -1,1 +1,1 @@
-![PDBe-KB logo](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/PDBE-KB_logo_2019_black_text.png/798px-PDBE-KB_logo_2019_black_text.png =250x)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/PDBE-KB_logo_2019_black_text.png/798px-PDBE-KB_logo_2019_black_text.png" alt="PDBe-KB logo" style="width:100px"/>
