@@ -19,3 +19,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[DynaMine]]
 * [[EFoldMine]]
 * [[MetalPDB]]
+* [[ChannelsDB]]
