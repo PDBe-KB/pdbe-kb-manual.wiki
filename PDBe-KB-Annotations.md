@@ -15,3 +15,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[AKID]]
 * [[Missense3D]]
 * [[P2rank]]
+* [[FoldX]]
