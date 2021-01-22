@@ -1,3 +1,5 @@
+[[Home]] > **PDBe-KB Annotations**
+
 # PDBe-KB Annotations
 
 PDBe-KB (Protein Data Bank in Europe - Knowledge Base) is a community-driven resource managed by the [PDBe team](https://pdbe.org/), collating functional annotations and predictions for structure data in the PDB archive. PDBe-KB is a collaborative effort between PDBe and a diverse group of [bioinformatics resources and research teams](https://www.ebi.ac.uk/pdbe/pdbe-kb/partners).
