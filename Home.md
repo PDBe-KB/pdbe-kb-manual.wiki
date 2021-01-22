@@ -11,3 +11,4 @@
 * [[P2rank]]
 * [[FoldX]]
 * [[DynaMine]]
+* [[EFoldMine]]
