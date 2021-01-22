@@ -14,3 +14,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[Mechanism And Catalytic Site Atlas]]
 * [[AKID]]
 * [[Missense3D]]
+* [[P2rank]]
