@@ -1,4 +1,4 @@
-[[Home]] > [[PDBe-KB Annotations]] > **Superposition**
+[[Home]] > [[PDBe-KB Annotations]] > **Mechanism And Catalytic Site Atlas**
 
 # Mechanism And Catalytic Site Atlas (M-CSA)
 
