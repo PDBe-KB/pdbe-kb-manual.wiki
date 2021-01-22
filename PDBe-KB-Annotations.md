@@ -9,3 +9,6 @@ PDBe-KB contains data contributed by projects such as [SIFTS](http://www.ebi.ac.
 Please cite PDBe-KB as: [PDBe-KB consortium, PDBe-KB: a community-driven resource for structural and functional annotations. Nucleic Acids Research, Database Issue (2020)](https://academic.oup.com/nar/article/48/D1/D344/5580911)
 
 These pages describe the annotations provided by the [PDBe-KB Consortium Members](https://www.ebi.ac.uk/pdbe/pdbe-kb/partners)
+
+## List of annotations
+* [[Mechanism And Catalytic Site Atlas]]
