@@ -1,4 +1,4 @@
-[[Home]] > **Superposition****
+[[Home]] > **Superposition**
 
 # Mechanism And Catalytic Site Atlas (M-CSA)
 
