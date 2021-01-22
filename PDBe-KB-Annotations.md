@@ -20,3 +20,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[EFoldMine]]
 * [[MetalPDB]]
 * [[ChannelsDB]]
+* [[canSAR]]
