@@ -14,3 +14,4 @@
 * [[EFoldMine]]
 * [[MetalPDB]]
 * [[ChannelsDB]]
+* [[canSAR]]
