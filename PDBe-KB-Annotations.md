@@ -16,3 +16,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[Missense3D]]
 * [[P2rank]]
 * [[FoldX]]
+* [[DynaMine]]
