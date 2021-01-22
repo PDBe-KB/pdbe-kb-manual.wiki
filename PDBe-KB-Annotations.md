@@ -18,3 +18,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[FoldX]]
 * [[DynaMine]]
 * [[EFoldMine]]
+* [[MetalPDB]]
