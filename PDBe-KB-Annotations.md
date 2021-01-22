@@ -12,3 +12,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 
 ## List of annotations
 * [[Mechanism And Catalytic Site Atlas]]
+* [[AKID]]
