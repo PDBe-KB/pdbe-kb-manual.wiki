@@ -21,3 +21,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[MetalPDB]]
 * [[ChannelsDB]]
 * [[canSAR]]
+* [[3DComplex]]
