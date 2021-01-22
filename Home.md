@@ -4,5 +4,5 @@
 * [[Sequence conservation scores|Sequence conservation scores]]
 * [[Superposition]]
 
-## Annotations provided by PDBe-KB Consortium Members
+## [[PDBe-KB Annotations]]
 * [[Mechanism And Catalytic Site Atlas]] 
