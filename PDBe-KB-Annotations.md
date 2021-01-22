@@ -17,3 +17,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[P2rank]]
 * [[FoldX]]
 * [[DynaMine]]
+* [[EFoldMine]]
