@@ -1,29 +1,8 @@
 # Welcome to the PDBe-KB User Guide wiki!
 
-## Data and Service Guides
-* [[Sequence conservation scores|Sequence conservation scores]]
-* [[Superposition]]
+These pages describe the various data that are being displayed and made accessible on the various [PDBe](https://pdbe.org) and [PDBe-KB](https://pdbe-kb.org) pages. The processes for generating these data are explained (e.g. [[Superposition]]) and all the [[PDBe-KB Annotations]] provided by members of the [PDBe-KB Consortium](https://www.ebi.ac.uk/pdbe/pdbe-kb/guidelines) are described in detail. 
 
-## [[PDBe-KB Annotations]]
-* [[Mechanism And Catalytic Site Atlas]] 
-* [[AKID]]
-* [[Missense3D]]
-* [[P2rank]]
-* [[FoldX]]
-* [[DynaMine]]
-* [[EFoldMine]]
-* [[MetalPDB]]
-* [[ChannelsDB]]
-* [[canSAR]]
-* [[3DComplex]]
-* [[KinCore]]
-* [[DEPTH]]
-* [[3DLigandSite]]
-* [[Covalentizer]]
-* [[CATH-FunSites]]
-* [[FireProt DB]]
-* [[POPScomp]]
-* [[MolMeDB]]
-* [[14-3-3-pred]]
-* [[WEBnm@]]
-* [[KnotProt]]
+## Data and Service Guides
+* [[Sequence conservation scores|Sequence conservation scores]]: Information on how the sequence conservation pipeline generated data for PDBe-KB
+* [[Superposition]]: Information on the process for aligning and clustering structures in PDBe-KB
+* [[PDBe-KB Annotations]]: Detailed description of all the annotations contributed by PDBe-KB Partner Resources
