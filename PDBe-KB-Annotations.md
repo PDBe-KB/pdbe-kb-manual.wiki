@@ -11,25 +11,36 @@ Please cite PDBe-KB as: [PDBe-KB consortium, PDBe-KB: a community-driven resourc
 These pages describe the annotations provided by the [PDBe-KB Consortium Members](https://www.ebi.ac.uk/pdbe/pdbe-kb/partners)
 
 ## List of annotations
-* [[Mechanism And Catalytic Site Atlas]]
-* [[AKID]]
-* [[Missense3D]]
-* [[P2rank]]
-* [[FoldX]]
-* [[DynaMine]]
-* [[EFoldMine]]
-* [[MetalPDB]]
-* [[ChannelsDB]]
-* [[canSAR]]
-* [[3DComplex]]
-* [[KinCore]]
-* [[DEPTH]]
-* [[3DLigandSite]]
-* [[Covalentizer]]
-* [[CATH-FunSites]]
-* [[FireProt DB]]
-* [[POPScomp]]
-* [[MolMeDB]]
+### 1-9
 * [[14-3-3-pred]]
-* [[WEBnm@]]
+* [[3DComplex]]
+* [[3DLigandSite]]
+### A
+* [[AKID]]
+### C
+* [[canSAR]]
+* [[CATH-FunSites]]
+* [[ChannelsDB]]
+* [[Covalentizer]]
+### D
+* [[DEPTH]]
+* [[DynaMine]]
+### E
+* [[EFoldMine]]
+### F
+* [[FireProt DB]]
+* [[FoldX]]
+### K
+* [[KinCore]]
 * [[KnotProt]]
+### M
+* [[Mechanism And Catalytic Site Atlas]]
+* [[MetalPDB]]
+* [[Missense3D]]
+* [[MolMeDB]]
+### P
+* [[P2rank]]
+* [[POPScomp]]
+* [[ProKinO]]
+### W
+* [[WEBnm@]]
