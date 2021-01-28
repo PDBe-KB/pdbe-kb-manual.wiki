@@ -32,3 +32,4 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[MolMeDB]]
 * [[14-3-3-pred]]
 * [[WEBnm@]]
+* [[KnotProt]]
