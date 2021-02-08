@@ -18,6 +18,7 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 ### A
 * [[AKID]]
 ### C
+* [[CaMKiNet]]
 * [[canSAR]]
 * [[CATH-FunSites]]
 * [[ChannelsDB]]
