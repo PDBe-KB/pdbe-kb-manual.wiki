@@ -44,5 +44,7 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[P2rank]]
 * [[POPScomp]]
 * [[ProKinO]]
+### S
+* [[Scop3P]]
 ### W
 * [[WEBnm@]]
