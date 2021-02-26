@@ -9,7 +9,7 @@ This page provides a description of the annotations provided by this [PDBe-KB Co
 ## Basic Information
 
 ### What is the FTP URL of the provided annotations (JSON format)?
-Not yet available
+[ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/FireProtDB/](ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/FireProtDB/)
 
 ### What is the URL of the data resource/software? 
 [https://loschmidt.chemi.muni.cz/fireprotdb](https://loschmidt.chemi.muni.cz/fireprotdb)
