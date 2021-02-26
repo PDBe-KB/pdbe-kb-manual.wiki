@@ -9,7 +9,7 @@ This page provides a description of the annotations provided by this [PDBe-KB Co
 ## Basic Information
 
 ### What is the FTP URL of the provided annotations (JSON format)?
-Not yet available.
+[ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/Scop3P/](ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/Scop3P/)
 
 ### What is the URL of the data resource/software? 
 [https://iomics.ugent.be/scop3p/index](https://iomics.ugent.be/scop3p/index)
