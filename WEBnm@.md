@@ -9,7 +9,7 @@ This page provides a description of the annotations provided by this [PDBe-KB Co
 ## Basic Information
 
 ### What is the FTP URL of the provided annotations (JSON format)?
-Not yet available
+[ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/webNMA/](ftp://ftp.ebi.ac.uk/pub/databases/pdbe-kb/annotations/webNMA/)
 
 ### What is the URL of the data resource/software? 
 [http://apps.cbu.uib.no/webnma3/](http://apps.cbu.uib.no/webnma3/)
