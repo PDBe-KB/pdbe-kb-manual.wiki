@@ -46,5 +46,6 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 * [[ProKinO]]
 ### S
 * [[Scop3P]]
+* [[SKEMPI2]]
 ### W
 * [[WEBnm@]]
