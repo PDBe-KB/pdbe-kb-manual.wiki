@@ -29,6 +29,7 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 ### E
 * [[EFoldMine]]
 * [[ELM]]
+* [[EMV]]
 ### F
 * [[FireProt DB]]
 * [[FoldX]]
