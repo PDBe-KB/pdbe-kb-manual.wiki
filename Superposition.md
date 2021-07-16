@@ -22,7 +22,7 @@ Segments are derived by computing a pairwise dissimilarity matrix of overlaps be
 A cluster is a collection of individual chains within each segment that, upon structural alignment, fits within an acceptable range of a similarity score. To cater for the potential difference in protein chain length within a segment, the Q-score was chosen as it considers both alignment length and RMSD value when measuring the alignment results (source).
 
 ### How are clusters derived?
-All structural chains within a segment were aligned using Gesamt (source). The average-linkage clustering algorithm is used to cluster the reverse Q-score (1-Q-score) of each pair of chains in the alignment. A fixed cutoff value is applied to separate the protein chains into clusters.
+All structural chains within a segment were aligned using Gesamt (source). The average-linkage clustering algorithm is used to cluster the reverse Q-score (1-Q-score) of each pair of chains in the alignment. A fixed cutoff value of 0.8 is applied to separate the protein chains into clusters.
 
 ## Example
 A good example to illustrate structural clusters is protein P21980 (link), which has a single segment mapped to 19 different PDB chains.
