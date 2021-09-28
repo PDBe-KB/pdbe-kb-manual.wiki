@@ -1,6 +1,6 @@
 # Welcome to the PDBe-KB User Guide wiki!
 
-These pages describe the various data that are being displayed and made accessible on the various [PDBe](https://pdbe.org) and [PDBe-KB](https://pdbe-kb.org) pages. The processes for generating these data are explained (e.g. [[Superposition]]) and all the [[PDBe-KB Annotations]] provided by members of the [PDBe-KB Consortium](https://www.ebi.ac.uk/pdbe/pdbe-kb/guidelines) are described in detail. 
+These pages describe the various data that are being displayed and made accessible on the various [PDBe](https://pdbe.org) and [PDBe-KB](https://pdbe-kb.org) pages. The processes for generating these data are explained (e.g. [[Superposition]]) and all the [[PDBe-KB Annotations]] provided by [[members|https://www.ebi.ac.uk/pdbe/pdbe-kb/partners]] of the [PDBe-KB Consortium](https://www.ebi.ac.uk/pdbe/pdbe-kb/guidelines) are described in detail. 
 
 ## Data and Service Guides
 * [[Sequence conservation scores|Sequence conservation scores]]: Information on how the sequence conservation pipeline generated data for PDBe-KB
