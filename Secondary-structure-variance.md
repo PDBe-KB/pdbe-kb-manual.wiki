@@ -45,7 +45,7 @@ The data provided is freely available for academic and commercial use under Crea
 ### Contributors
 * [Sreenath Nair](https://github.com/sreenathnair) - Implementation
 * [Mandar Deshpande](https://github.com/mandarsd) - Implementation
-* [Mihaly Varadi](https://github.com/mvaradi) - Management
+* [Mihaly Varadi](https://github.com/mvaradi) - Project Management
 
 ### References
 
