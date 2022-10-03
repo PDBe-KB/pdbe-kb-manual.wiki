@@ -10,9 +10,9 @@ The PDBe-KB aggregated views of proteins pages show the observed secondary struc
 ![image](https://user-images.githubusercontent.com/24314338/193550937-502d6c7c-66d5-4b3b-83f1-de34e6eac7f4.png)
 
 ## Background
-The display of protein secondary structure data along a 1D sequence helps to show the structural context for protein sequences. However, this has routinely only shown discrete secondary structure for an individual protein structure. The OverProt software [1], developed by Adam Midlik and colleagues from the [Svobodová group at CEITEC](https://www.ceitec.cz/doc-rndr-radka-svobodova-ph-d/u17518), collates the secondary structure information for a population of protein structures to give the secondary structure variance.
+The display of protein secondary structure data along a 1D sequence helps to show the structural context for protein sequences. However, this has routinely only shown discrete secondary structure for an individual protein structure.
 
-PDBe-KB team members worked with Adam Midlik to implement the logic of the OverProt software on all PDB entries, generating secondary structure variance for each UniProt accession. Our process calculates the relative frequency of alpha-helices, beta-strands and loop regions for each observed amino acid. 
+PDBe-KB team members worked with Adam Midlik, the developer of OverProt [1] from the [Svobodová group at CEITEC](https://www.ceitec.cz/doc-rndr-radka-svobodova-ph-d/u17518), to design a data visualisation for representing the secondary structure variance for a specific amino acid. We implemented a new PDB ProtVista track to aggregate these data across the whole PDB archive, generating secondary structure variance for their corresponding UniProt accessions. Our process calculates the relative frequency of alpha-helices, beta-strands and loop regions for each observed amino acid. 
 
 ## Data display
 
@@ -31,12 +31,12 @@ The secondary structure variation data can be directly accessed programmatically
 ### Secondary structure variance data
 This API endpoint returns a JSON response that is simpler and easier to parse.
 
-For example: [https://wwwdev.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/variation/P62995](https://wwwdev.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/variation/P62995)
+For example: [https://www.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/variation/P62995](https://www.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/variation/P62995)
 
 ### Secondary structure variance data in ProtVista format
 The API endpoint returns a JSON response formatted in a way that makes it possible to directly render and display the annotations in PDB ProtVista.
 
-For example: [https://wwwdev.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/protvista/variation/P62995](https://wwwdev.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/protvista/variation/P62995)
+For example: [https://www.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/protvista/variation/P62995](https://www.ebi.ac.uk/pdbe/aggregated-api/uniprot/secondary_structures/protvista/variation/P62995)
 
 ### License
 
