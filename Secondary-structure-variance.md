@@ -12,7 +12,7 @@ The PDBe-KB aggregated views of proteins pages show the observed secondary struc
 ## Background
 The display of protein secondary structure data along a 1D sequence helps to show the structural context for protein sequences. However, this has routinely only shown discrete secondary structure for an individual protein structure.
 
-PDBe-KB team members worked with Adam Midlik, the developer of OverProt [1] from the [Svobodová group at CEITEC](https://www.ceitec.cz/doc-rndr-radka-svobodova-ph-d/u17518), to design a data visualisation for representing the secondary structure variance for a specific amino acid. We implemented a new PDB ProtVista track to aggregate these data across the whole PDB archive, generating secondary structure variance for their corresponding UniProt accessions. Our process calculates the relative frequency of alpha-helices, beta-strands and loop regions for each observed amino acid. 
+The PDBe team worked with Adam Midlik, the developer of OverProt [1] from the [Svobodová group at CEITEC](https://www.ceitec.cz/doc-rndr-radka-svobodova-ph-d/u17518), to design a data visualisation for representing the secondary structure variance for a specific amino acid. We implemented a new PDB ProtVista track to aggregate these data across the whole PDB archive, generating secondary structure variance for their corresponding UniProt accessions. Our process calculates the relative frequency of alpha-helices, beta-strands and loop regions for each observed amino acid. 
 
 ## Data display
 
