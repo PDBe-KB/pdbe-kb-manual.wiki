@@ -5,4 +5,5 @@ These pages describe the various data that are being displayed and made accessib
 ## Data and Service Guides
 * [[Sequence conservation scores|Sequence conservation scores]]: Information on how the sequence conservation pipeline generated data for PDBe-KB
 * [[Superposition]]: Information on the process for aligning and clustering structures in PDBe-KB
+* [[Secondary structure variance]]: Information on how we calculate and display secondary structure variance
 * [[PDBe-KB Annotations]]: Detailed description of all the annotations contributed by PDBe-KB Partner Resources
