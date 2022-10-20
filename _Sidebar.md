@@ -2,6 +2,6 @@
 Links to documentation of data integration and data generation pipelines.
 
 * [[Sequence conservation scores|Sequence conservation scores]]
-* [[Superposition]]
+* [[Structural superposition]]
 * [[Secondary structure variance]]
 
