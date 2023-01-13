@@ -16,25 +16,25 @@ A segment is a UniProt sequence region that maps to one or more overlapping PDB 
 #### Above: A ProtVista component showing three different segments in a protein.
 
 ### How are segments derived?
-Segments are derived by computing a pairwise dissimilarity matrix of overlaps between PDB chains. The score for each pair of PDB chains is denoted by 1-Jaccard_score, where Jaccard score is the number of common residues divided by the number of residues in the union of the two chains. PDB chains are then clustered into a hierarchical tree and collated into segments based on a cutoff score.
+Segments are derived by computing a pairwise dissimilarity matrix of overlaps between PDB chains. The score for each pair of PDB chains is denoted by 1-Jaccard score, where Jaccard score is the number of common residues divided by the number of residues in the union of the two chains. PDB chains are then clustered into a hierarchical tree and collated into segments based on a cutoff score.
 
 ### What is a cluster?
-A cluster is a collection of individual chains within each segment that, upon structural alignment, fits within an acceptable range of a similarity score. In other words, clusters are groups of protein chains predicted to be in the same conformational state, based on model coordinates
+A cluster is a collection of individual peptide chains within each segment that, upon structural alignment, fits within an acceptable range of a similarity score. In other words, clusters are groups of protein chains predicted to be in the same conformational state, based on model coordinates. 
 
-Similarity scores are computed by calculating the CA distance between each residue per chain in the segment, creating a matrix of distances. For example, if a segment has 5 chains, each with exactly 150 residues, 5 CA distance matrices (CDMs) of dimension 150*150 are produced. Chain-chain comparisons are made by computing the absolute difference between elements in the two chains' CDMs, creating a distance-difference matrix (DDM). Finally, we compute a score by summating the upper triangle of each unique DDM. To account for possible gaps in the DDMs, caused by a lack of residue coordinates, these scores are multiplied by a value between 0-1, where 1 represents the absence of any gaps. In summary, low scores represent chains with high structural similarity.
+Similarity scores are computed by calculating the CA distance between each residue per chain in the segment, creating a matrix of distances. If a segment has 5 chains, each with exactly 150 residues, 5 CA distance matrices (CDMs) of dimension 150*150 are produced. Chain-chain comparisons are made by computing the absolute difference between elements in the two chains' CDMs, creating a distance-difference matrix (DDM). Finally, we compute a score by summating the upper triangle of each unique DDM. To account for possible gaps in the DDMs, caused by a lack of residue coordinates, these scores are multiplied by a scaler between 0-1, where 1 represents the absence of any gaps. In summary, low scores represent chains with high structural similarity.
 
 ### How are clusters derived?
-All structural chains within a segment were aligned in 3D space using [GESAMT](https://www.ccp4.ac.uk/html/gesamt.html) ([Krissinel & Henrick, 2004](https://journals.iucr.org/d/issues/2004/12/01/ba5056/index.html)). Since 19th September 2022, GESAMT is only used for superimposing chains and is not required for clustering. The average-linkage clustering algorithm (UPGMA) is used to cluster the scores for each pair of chains in the segment. A fixed cutoff value of 70 % of the parent node's score (e.g. cutoff for segment with parent node at 2100 Angstroms is 1470 Angstroms) is applied to separate the chains into clusters.
+All peptide chains within a segment were structurally aligned in 3D space using [GESAMT](https://www.ccp4.ac.uk/html/gesamt.html) ([Krissinel & Henrick, 2004](https://journals.iucr.org/d/issues/2004/12/01/ba5056/index.html)). Since 19th September 2022, GESAMT is only used for superimposing chains and is not required for clustering. The average-linkage clustering algorithm (UPGMA) is used to cluster the scores for each pair of chains in the segment. A fixed cutoff value of 70 % of the parent node's score is applied to separate the chains into clusters (e.g. cutoff for segment with parent node at 2100 Angstroms is 1470 Angstroms).
 
 ## Example
-A good example to illustrate structural clusters is protein P21980 (link), which has a single segment mapped to 19 different PDB chains.
+A good example to illustrate structural clusters is [P21980](https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P21980), which has a single segment mapped to 19 different PDB chains.
 
 ![example of mapped structures](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_2.jpg)
 #### Above: Some of the structures mapped to P21980 contain unobserved regions (the grey gaps between the blue regions). Due to the clustering of overlapping regions into a segment, all of the chains for this protein fall into one segment.
 
 The PDB chains were structurally aligned using GESAMT and the pairwise CA distance-based similarity were used to cluster the chains, illustrated by this dendrogram:
 
-<img src="http://ftp.ebi.ac.uk/pub/databases/pdbe-kb/superposition/P/P21980/segment1_dendogram.png" alt="dendrogram example" width="500"/>
+<img src="http://ftp.ebi.ac.uk/pub/databases/pdbe-kb/superposition/P/P21980/segment1_dendogram.png" alt="P21980 dendrogram example" width="500"/>
 
 #### Above: A dendrogram showing the clustering for protein P21980
 
