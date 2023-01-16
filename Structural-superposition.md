@@ -4,7 +4,7 @@
 
 A weekly process generates superposed UniProt segments for the whole PDB archive. These superpositions are made available on the [aggregated views of proteins](https://pdbe-kb.org/proteins), where clustered, superposed PDB chains can be displayed using the interactive 3D molecular viewer, [Mol*](https://github.com/PDBeurope/pdbe-molstar/wiki).
 
-This page describes the process of superposing and clustering the PDB chains and provides examples of the data visualisation.
+This page describes the process of superposing and clustering the PDB chains and provides examples of data visualisation.
 
 ## Background
 
@@ -32,7 +32,7 @@ A good example to illustrate structural clusters is [P21980](https://www.ebi.ac.
 ![example of mapped structures](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_2.jpg)
 #### Above: Some of the structures mapped to P21980 contain unobserved regions (the grey gaps between the blue regions). Due to the assignment of overlapping regions into a segment, all of the chains for this protein fall into one segment.
 
-The PDB chains were structurally aligned using GESAMT and the pairwise CA distance-based similarity were used to cluster the chains, illustrated by this dendrogram:
+The PDB chains were structurally aligned using GESAMT and the pairwise CA distance-based similarity was used to cluster the chains, illustrated by this dendrogram:
 
 <img src="http://ftp.ebi.ac.uk/pub/databases/pdbe-kb/superposition/P/P21980/segment1_dendogram.png" alt="P21980 dendrogram example" width="500"/>
 
@@ -43,26 +43,23 @@ At the time of writing, this example shows that the segment can be clustered int
 Each week, the clustering results are updated if newly deposited structures (or revised models) are published to the PDB. This can sometimes change the clustering results if new the structure(s) are considerably different to the existing models, potentially illuminating new states to the protein's conformational landscape.
 
 ## Clusters seen on Mol*
-The 3D viewer (Mol*) on PDBe-KB protein page shows the superposition per cluster. Each cluster has one representative chain, chosen based on the model quality, resolution, observed residues ratio and UniProt sequence coverage.
+The 3D viewer (Mol*) on the PDBe-KB protein page shows the superposition per cluster. Each cluster has one representative chain, chosen based on the model quality, resolution, observed residues ratio and UniProt sequence coverage.
 
-<!-- ![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_4.jpg) -->
 <img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_4.png" alt="cluster example" width="600"/>
-<br>
 
 #### Above: Illustration of how cluster annotations from the dendrogram map to the labels in the Mol* viewer. Orange and green boxes have been added to highlight the equivalence between annotations. 
 
-All chains within a given segment can be viewed in Mol*. The segment definition can be changed by clicking on the residue range in the top left of the window (see "Select Segment"). By default, only one representative chain is displayed per cluster but this can be toggled using the drop down menus on the left hand side of the window. The appearance of the protein can be modified by clicking the "Components" tab on the right hand side of the window and adjusting Mol*'s built-in appearance options. 
+All chains within a given segment can be viewed in Mol*. The segment definition can be changed by clicking on the residue range in the top left of the window (see "Select Segment"). By default, only one representative chain is displayed per cluster but this can be toggled using the drop-down menus on the left-hand side of the window. The appearance of the protein can be modified by clicking the "Components" tab on the right-hand side of the window and adjusting Mol*'s built-in appearance options. 
 
-<br>
-<!-- ![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_5.jpg) -->
 <img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_5.png" alt="clusters in Mol*" width="1000"/>
-<br>
 
-#### Above: Clusters as seen on Mol*. The 3D viewer shows the superposition of representatives of each cluster on the first page load.
+#### Above: Clusters as seen on Mol*. The 3D viewer shows the superposition of representatives of each cluster on the first-page load.
 
 ## Including Alphafold model
 
-Since October 2022, the [Alphafold structure](https://alphafold.ebi.ac.uk/) for the viewed UniProt sequence can be structurally aligned to the experimentally determined chains. On the right-hand side of the viewer, click the "Load AlphaFold structure" button. The Alphafold structure will be automatically aligned to the cluster representatives, with RMSD displayed under the "AlphaFold Superposition" tab. The structure prediction confidence score (pLDDT) is displayed on the chain as marine blue (high confidence) to red (low confidence), with sliders on the right-hand side to toggle pLDDT cutoff and opacity. The predicted alignment error (PAE) matrix is also displayed. 
+Since October 2022, the [Alphafold structure](https://alphafold.ebi.ac.uk/) for the viewed UniProt sequence can be structurally aligned to the experimentally determined chains. On the viewer's right-hand side, click the "Load AlphaFold structure" button. The Alphafold structure will be automatically aligned to the cluster representatives, with RMSD displayed under the "AlphaFold Superposition" tab. The structure prediction confidence score (pLDDT) is displayed on the chain as marine blue (high confidence) to red (low confidence), with sliders on the right-hand side to toggle pLDDT cutoff and opacity. The predicted alignment error (PAE) matrix is also displayed. 
+
+<!-- ![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_6.png) -->
 
 <img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_6.png" alt="Alphafold structural alignment" width="900"/>
 
