@@ -45,7 +45,9 @@ Each week, the clustering results are updated if newly deposited structures (or 
 ## Clusters seen on Mol*
 The 3D viewer (Mol*) on PDBe-KB protein page shows the superposition per cluster. Each cluster has one representative chain, chosen based on the model quality, resolution, observed residues ratio and UniProt sequence coverage.
 
-![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_4.jpg)
+<!-- ![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_4.jpg) -->
+![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/updated_2022/sup_4.png)
 
-![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_5.jpg)
+<!-- ![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_5.jpg) -->
+![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/updated_2022/sup_5.png)
 #### Above: Clusters as seen on Mol*. The 3D viewer shows the superposition of representatives of each cluster on the first page load.
