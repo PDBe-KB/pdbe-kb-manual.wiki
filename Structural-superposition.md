@@ -19,9 +19,9 @@ A segment is a UniProt sequence region that maps to one or more overlapping PDB 
 Segments are derived by computing a pairwise dissimilarity matrix of overlaps between PDB chains. The score for each pair of PDB chains is denoted by 1-Jaccard score, where Jaccard score is the number of common residues divided by the number of residues in the union of the two chains. PDB chains are then clustered into a hierarchical tree and collated into segments based on a cutoff score.
 
 ### What is a cluster?
-A cluster is a collection of individual peptide chains within each segment that, upon structural alignment, fits within an acceptable range of a similarity score. In other words, clusters are groups of protein chains predicted to be in the same conformational state, based on model coordinates. 
+A cluster is a collection of individual peptide chains within each segment that, upon structural alignment, fits within an acceptable range of a similarity score. In other words, clusters are groups of protein chains in a similar conformational state, based on model coordinates. 
 
-Similarity scores are computed by calculating the CA distance between each residue per chain in the segment, creating a matrix of distances. If a segment has 5 chains, each with exactly 150 residues, 5 CA distance matrices (CDMs) of dimension 150*150 are produced. Chain-chain comparisons are made by computing the absolute difference between elements in the two chains' CDMs, creating a distance-difference matrix (DDM). Finally, we compute a score by summating the upper triangle of each unique DDM. To account for possible gaps in the DDMs, caused by a lack of residue coordinates, these scores are multiplied by a scaler between 0-1, where 1 represents the absence of any gaps. In summary, low scores represent chains with high structural similarity.
+Similarity scores are computed by calculating the CA distance between each residue per chain in the segment, creating a matrix of distances. For example, if a segment has 5 chains, each with exactly 150 residues, 5 CA distance matrices (CDMs) of dimension 150*150 are produced. Chain-chain comparisons are made by computing the absolute difference between elements in the two chains' CDMs, creating a distance-difference matrix (DDM). Finally, we compute a score by summating the upper triangle of each unique DDM. To account for possible gaps in the DDMs, caused by a lack of residue coordinates, these scores are multiplied by a scaler between 0-1, where 1 represents the absence of any gaps. In summary, low scores represent chains with high structural similarity.
 
 ### How are clusters derived?
 All peptide chains within a segment were structurally aligned in 3D space using [GESAMT](https://www.ccp4.ac.uk/html/gesamt.html) ([Krissinel & Henrick, 2004](https://journals.iucr.org/d/issues/2004/12/01/ba5056/index.html)). Since 19th September 2022, GESAMT is only used for superimposing chains and is not required for clustering. The average-linkage clustering algorithm (UPGMA) is used to cluster the scores for each pair of chains in the segment. A fixed cutoff value of 70 % of the parent node's score is applied to separate the chains into clusters (e.g. cutoff for segment with parent node at 2100 Angstroms is 1470 Angstroms).
@@ -30,7 +30,7 @@ All peptide chains within a segment were structurally aligned in 3D space using 
 A good example to illustrate structural clusters is [P21980](https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P21980), which has a single segment mapped to 19 different PDB chains.
 
 ![example of mapped structures](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_2.jpg)
-#### Above: Some of the structures mapped to P21980 contain unobserved regions (the grey gaps between the blue regions). Due to the clustering of overlapping regions into a segment, all of the chains for this protein fall into one segment.
+#### Above: Some of the structures mapped to P21980 contain unobserved regions (the grey gaps between the blue regions). Due to the assignment of overlapping regions into a segment, all of the chains for this protein fall into one segment.
 
 The PDB chains were structurally aligned using GESAMT and the pairwise CA distance-based similarity were used to cluster the chains, illustrated by this dendrogram:
 
@@ -40,14 +40,29 @@ The PDB chains were structurally aligned using GESAMT and the pairwise CA distan
 
 At the time of writing, this example shows that the segment can be clustered into two conformations, one containing four chains (green in Image 3), and another containing 15 (red in Image 3). This simply denotes that these two clusters are divergent enough based on the CA distance-based similarity scores between contained chains. 
 
-Each week, the clustering results are updated if newly deposited structures (or revised models) are published to the PDB. This can sometimes change the clustering results if new structure are considerably different in structure, potentially illuminating new states to the protein's conformational landscape!
+Each week, the clustering results are updated if newly deposited structures (or revised models) are published to the PDB. This can sometimes change the clustering results if new the structure(s) are considerably different to the existing models, potentially illuminating new states to the protein's conformational landscape.
 
 ## Clusters seen on Mol*
 The 3D viewer (Mol*) on PDBe-KB protein page shows the superposition per cluster. Each cluster has one representative chain, chosen based on the model quality, resolution, observed residues ratio and UniProt sequence coverage.
 
 <!-- ![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_4.jpg) -->
-![cluster example](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/updated_2022/sup_4.png)
+<img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_4.png" alt="cluster example" width="600"/>
+<br>
 
+#### Above: Illustration of how cluster annotations from the dendrogram map to the labels in the Mol* viewer. Orange and green boxes have been added to highlight the equivalence between annotations. 
+
+All chains within a given segment can be viewed in Mol*. The segment definition can be changed by clicking on the residue range in the top left of the window (see "Select Segment"). By default, only one representative chain is displayed per cluster but this can be toggled using the drop down menus on the left hand side of the window. The appearance of the protein can be modified by clicking the "Components" tab on the right hand side of the window and adjusting Mol*'s built-in appearance options. 
+
+<br>
 <!-- ![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/sup_5.jpg) -->
-![clusters in Mol*](https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/updated_2022/sup_5.png)
+<img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_5.png" alt="clusters in Mol*" width="1000"/>
+<br>
+
 #### Above: Clusters as seen on Mol*. The 3D viewer shows the superposition of representatives of each cluster on the first page load.
+
+## Including Alphafold model
+
+<img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_6.png" alt="Alphafold structural alignment" width="1000"/>
+<br>
+
+#### Above: Alphafold structure superposed to the representatives from each cluster. 
