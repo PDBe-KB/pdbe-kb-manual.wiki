@@ -62,7 +62,9 @@ All chains within a given segment can be viewed in Mol*. The segment definition 
 
 ## Including Alphafold model
 
+Since October 2022, the [Alphafold structure](https://alphafold.ebi.ac.uk/) for the viewed UniProt sequence can be structurally aligned to the experimentally determined chains. On the right-hand side of the viewer, click the "Load AlphaFold structure" button. The Alphafold structure will be automatically aligned to the cluster representatives, with RMSD displayed under the "AlphaFold Superposition" tab. The structure prediction confidence score (pLDDT) is displayed on the chain as marine blue (high confidence) to red (low confidence), with sliders on the right-hand side to toggle pLDDT cutoff and opacity. The predicted alignment error (PAE) matrix is also displayed. 
+
 <img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_6.png" alt="Alphafold structural alignment" width="1000"/>
 <br>
 
-#### Above: Alphafold structure superposed to the representatives from each cluster. 
+#### Above: Alphafold structure superposed to the representatives from each cluster. Representative chains have been hidden for clarity. 
