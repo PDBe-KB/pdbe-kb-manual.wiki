@@ -63,4 +63,6 @@ Since October 2022, the [Alphafold structure](https://alphafold.ebi.ac.uk/) for 
 
 <img src="https://www.ebi.ac.uk/pdbe/pdbe-kb/static/docs/superposition/2022_update/sup_6.png" alt="Alphafold structural alignment" width="900"/>
 
-#### Above: Alphafold structure superposed to the representatives from each cluster. Representative chains have been hidden for clarity. 
+#### Above: Alphafold structure superposed to the representatives from each cluster. Representative chains have been hidden for clarity.
+
+The source code for AlphaFold structural alignment tools is located in the [PDBe Mol* repository](https://github.com/molstar/pdbe-molstar/blob/master/src/app/superposition.ts).
