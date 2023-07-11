@@ -33,6 +33,7 @@ These pages describe the annotations provided by the [PDBe-KB Consortium Members
 ### F
 * [[FireProt DB]]
 * [[FoldX]]
+* [[FrustratometeR]]
 ### K
 * [[KinCore]]
 * [[KnotProt]]
