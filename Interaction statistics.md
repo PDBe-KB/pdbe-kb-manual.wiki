@@ -1,4 +1,4 @@
-[[Home]] > [[ligands]] **Aggregated Ligand Interactions**
+[[Home]] > **Interaction statistics**
 
 Macromolecules like proteins and nucleic acids orchestrate a vast array of intricate cellular processes
 that are essential for maintaining biological systems. A central aspect of this coordination is 
@@ -16,24 +16,18 @@ govern key biological functions across various systems. For example in enzymes, 
 between the protein and substrates determine the biochemcial reaction efficiency and specificity. Similarly,
 interactions between ligands and receptor proteins control signaling pathways. 
 
-To make the structural analysis
-of protein-ligand interactions easier for the researchers, the interactions between ligands and biological 
-assembly of all the deposited PDB entries are calculated using [PDBe Arpeggio](https://github.com/PDBeurope/arpeggio),
-and made available through PDBe entry pages and PDBe API. This information is quite useful if we are interested in instances
-of ligands within a PDB entry. But, what if we are interested in understanding the type of interactions or the type of 
-amino acids most frequently interacting with a ligand? In order to answer such type of questions from ligands' perspective,
-we have aggregated the interaction data for all the ligands from the PDB entries they are bound, and presented in the **interaction statistics** section of PDBe-KB Ligands.
+To make the structural analysisof protein-ligand interactions easier for the researchers, the interactions between ligands and biological assembly of all the deposited PDB entries are calculated using [PDBe Arpeggio](https://github.com/PDBeurope/arpeggio),and made available through PDBe entry pages and PDBe API. This information is quite useful if we are interested in instancesof ligands within a PDB entry. But, what if we are interested in understanding the type of interactions or the type of amino acids most frequently interacting with a ligand? In order to answer such type of questions from ligands' perspective,
+we have aggregated the interaction data for all the ligands from the PDB entries they are bound, and presented in the **Interaction statistics** section of PDBe-KB Ligands.
 
-![Aggregated interaction statistics of imatininb (STI)](interaction_statistics.png)
-*Aggregated interaction statistics of imatininb (STI)*
+![interaction statistics of imatininb (STI)](interaction_statistics.png)
+*Interaction statistics of imatininb (STI)*
 
-The interaction statistics shows a summarised view of aggregated ligand interactions from the PDB archive. The visualisation includes mainly
-two interactive components
+The interaction statistics shows a summarised view of aggregated protein-ligand interactions from the PDB archive. The visualisation includes mainly two interactive components
 
 ### Heat Map View
-The heat map shows *interactions per ligand atom* and *ligand atom-amino acid interactions* calculated as below:
-- $$\text{interactions per ligand atom} = \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}}$$
-- $$\text{ligand atom-amino acid interactions} = \frac{\text{Number of interactions between a ligand atom and an amino acid}}{\text{Number of interactions by the amino acid}}$$
+The heat map shows *Ligand atom interaction ratio* and *Ligand-amino acid interaction ratio* calculated as below:
+- $$\text{Ligand atom interaction ratio} = \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}}$$
+- $$\text{Ligand-amino acid interaction ratio} = \frac{\text{Number of interactions in a ligand-amino acid pair}}{\text{Number of interactions by the amino acid}}$$
 
 #### Features
 
