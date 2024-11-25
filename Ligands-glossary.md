@@ -12,7 +12,7 @@ PDB entries in which a [ligand](#ligand) exist as a non-polymer entity or [branc
 ----
 ## branched entity
 
-Oligosaccharides composed of monosaccharides are represented as branched entities in the PDB.
+An [entity](#entity) representing oligosaccharides as a branched chain of monosaccharides
 
 ----
 ## Chemical Component Dictionary (CCD)
@@ -37,17 +37,17 @@ Ligands are annotated as “drug-like” if the  protein binding to them is repo
 
 ----
 ## entity
-A chemically distinct molecule that can be polymeric or non-polymeric
+A chemically distinct polymeric or non-polymeric molecule in a PDB entry
 
 ----
 ## first observed in
 
-PDB entries from which the [model coordinates](#model-coordinates) definition of the [ligand](#ligand) was created 
+PDB entries from which the [model coordinates](#model-coordinates) definition of a [ligand](#ligand) is created 
 
 ----
 ## ideal coordinates
 
-An ideal structural definition of ligands based on the known covalent geometry using softwares such as [Corina](https://mn-am.com/products/corina/) from Molecular Network and [Omega](https://www.eyesopen.com/omega) from OpenEye 
+An ideal structural definition of ligand based on the known covalent geometry using softwares such as [Corina](https://mn-am.com/products/corina/) from Molecular Network and [Omega](https://www.eyesopen.com/omega) from OpenEye 
 
 -------
 ## ligand
@@ -58,7 +58,7 @@ A small molecule including [CCD](#chemical-component-dictionary-ccd), [PRD](#pep
 
 ## model coordinates
 
-A representative structural definition of [ligands](#ligand) including the spatial arrangement of atoms (x,y,z positions) and their connectivity from the first PDB entry it was observed in.
+A representative structural definition of [ligand](#ligand) including the spatial arrangement of atoms (x,y,z positions) and their connectivity from the first PDB entry it was observed in.
 
 -------
 ## Peptide-like Reference Dictionary (PRD)
