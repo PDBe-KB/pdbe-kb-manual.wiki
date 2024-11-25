@@ -33,11 +33,9 @@ two interactive components
 ### Heat Map View
 The heat map shows *interactions per ligand atom* and *ligand atom-amino acid interactions* calculated as below:
 $$
-\begin{align*}
-\text{interactions per ligand atom} &= \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}} \\
+\text{interactions per ligand atom} = \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}} \\
 \\
-\text{ligand atom-amino acid interactions} &= \frac{\text{Number of interactions between a ligand atom and an amino acid}}{\text{Number of interactions by the amino acid}}
-\end{align*}
+\text{ligand atom-amino acid interactions} = \frac{\text{Number of interactions between a ligand atom and an amino acid}}{\text{Number of interactions by the amino acid}}
 $$
 
 #### Features
