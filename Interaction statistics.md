@@ -26,8 +26,8 @@ The interaction statistics shows a summarised view of aggregated protein-ligand 
 
 ### Heat Map View
 The heat map shows *Ligand atom interaction ratio* and *Ligand-amino acid interaction ratio* calculated as below:
-- $$\text{Ligand atom interaction ratio} = \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}}$$
-- $$\text{Ligand-amino acid interaction ratio} = \frac{\text{Number of interactions in a ligand-amino acid pair}}{\text{Number of interactions by the amino acid}}$$
+- $$\text{Relative interaction frequency of ligand atom} = \frac {\text {Number of interactions by a ligand atom}}{\text {Number of interactions by all ligand atoms}} \times 100$$
+- $$\text{Relative interaction frequency of ligand-amino acid pair} = \frac{\text{Number of interactions between a ligand-amino acid pair}}{\text{Number of interactions by the amino acid}} \times 100$$
 
 #### Features
 
